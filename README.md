@@ -11,5 +11,5 @@ The solution was obtained with the assistance of Cursor analysis.
 解决方案是有Cursor辅助分析得到的。
 
 Usage:
-./setup_gadget.sh
+./setup_gadget.sh  
 ./my_usb_gadget
